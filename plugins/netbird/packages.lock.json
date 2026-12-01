@@ -1,18 +1,18 @@
 {
-  "version": "0.84.0",
-  "url": "https://github.com/netbirdio/netbird/releases/download/v0.84.0/netbird_0.84.0_linux_amd64.tar.gz",
-  "sha256": "2d570cd4edba9231bb2d71133d6d8128c19073d189ec319631ca43429b9e614e",
-  "size": 16581119,
-  "source": "https://github.com/netbirdio/netbird/tree/v0.84.0",
+  "version": "0.84.1",
+  "url": "https://github.com/netbirdio/netbird/releases/download/v0.84.1/netbird_0.84.1_linux_amd64.tar.gz",
+  "sha256": "f15fa32026307d58e41f8a7905d5f5448f902b3cb9af912f807fcc90aba18ded",
+  "size": 16581447,
+  "source": "https://github.com/netbirdio/netbird/tree/v0.84.1",
   "notices": [
     {
       "file": "LICENSE",
-      "url": "https://raw.githubusercontent.com/netbirdio/netbird/v0.84.0/LICENSE",
+      "url": "https://raw.githubusercontent.com/netbirdio/netbird/v0.84.1/LICENSE",
       "sha256": "8343fe949e32a30e2261c4f0967365271d08c4644e879dec5b998d1af666fdb3"
     },
     {
       "file": "BSD-3-Clause.txt",
-      "url": "https://raw.githubusercontent.com/netbirdio/netbird/v0.84.0/LICENSES/BSD-3-Clause.txt",
+      "url": "https://raw.githubusercontent.com/netbirdio/netbird/v0.84.1/LICENSES/BSD-3-Clause.txt",
       "sha256": "8d0942fc7276024d501b15b841763780af9c2ecb92671fe103d331b6a185296c"
     },
     {
