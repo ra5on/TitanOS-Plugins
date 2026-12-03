@@ -1,19 +1,19 @@
 {
-  "version": "1.104.7",
-  "url": "https://pkgs.tailscale.com/stable/tailscale_1.104.7_amd64.tgz",
-  "sha256": "e56693ff74a64f2591b7e819c280635a100aae1ddfb0ef058fcd052b7cd8d16c",
-  "size": 41386551,
-  "source": "https://github.com/tailscale/tailscale/tree/v1.104.7",
+  "version": "1.106.3",
+  "url": "https://pkgs.tailscale.com/stable/tailscale_1.106.3_amd64.tgz",
+  "sha256": "ac5448a454988d2463aca4676ba90a930d4c810169c1fd691c20c046692435e2",
+  "size": 41757022,
+  "source": "https://github.com/tailscale/tailscale/tree/v1.106.3",
   "notices": [
     {
       "file": "LICENSE",
-      "url": "https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/LICENSE",
+      "url": "https://raw.githubusercontent.com/tailscale/tailscale/v1.106.3/LICENSE",
       "sha256": "a7ca6186a7963a0a60740f6047760eecd7a0234e8c38bd7e1e0bbcb324bda45b"
     },
     {
       "file": "third-party.html",
       "url": "https://tailscale.com/licenses/tailscale",
-      "sha256": "4532a02ae0d1ee862126d0432586e75e1c6fb4edacc2ba18febf7c4586b81b95"
+      "sha256": "190fbb2a0af77295891daea6be010f11bc1d9918c542f3ad5770acba60124ee9"
     }
   ]
 }
